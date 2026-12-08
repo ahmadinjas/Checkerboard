@@ -1,0 +1,17 @@
+
+.row{
+    display: flex;
+}
+
+
+.box{
+    background-color: wheat;
+    height: 50px;
+    width: 50px;
+}
+.box1{
+    background-color: black;
+    height: 50px;
+    width: 50px;
+}
+

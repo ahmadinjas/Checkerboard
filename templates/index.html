@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+  <head>
+    <title>checkbord</title>
+    <link rel="stylesheet"type='text/css' href="{{url_for('static', filename='style.css')}}">
+
+  </head>
+  <body>
+    {%for i in range(0, rows, 1)%} 
+    <div class="row">
+     {%for x in range(0, cols, 1 )%}
+     {%if (x + i)%2 == 0 %}
+     <div class="box"></div>
+     {%else%}
+     <div class="box1"></div>
+     {%endif%}
+     {%endfor%}
+     </div>
+    {%endfor%}
+
+  </body>
+</html>
